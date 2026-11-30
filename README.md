@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2026.11.23.00` (2026-11-23)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-29
 - **Assets in release**: 2
 
 ## Popularity
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 319 · **Merged PRs**: 7 · **Open PRs**: 14 · **Closed issues**: 115 · **Open issues**: 33 · **Commits**: 7902
+- **Releases**: 319 · **Merged PRs**: 7 · **Open PRs**: 14 · **Closed issues**: 115 · **Open issues**: 33 · **Commits**: 7903
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-30 | 7 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-08-31 | 12 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-02 | 24 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-04 | 49 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-09 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-10-31 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-01 | 7 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-01 | 11 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-03 | 24 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-05 | 49 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-10 | 99 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -70,6 +70,15 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [wangle-v2026.11.23.00.tar.gz](https://github.com/facebook/wangle/releases/download/v2026.11.23.00/wangle-v2026.11.23.00.tar.gz) | 455.5 KiB | `native/unknown` |
 | [wangle-v2026.11.23.00.zip](https://github.com/facebook/wangle/releases/download/v2026.11.23.00/wangle-v2026.11.23.00.zip) | 716.9 KiB | `other` |
+
+## Distribution status
+
+Reported by **39** distros on [repology.org](https://repology.org/project/wangle). **1** are ✅ on the latest upstream release, **21** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2026.11.23.00` | ✅ latest |
+| Nix unstable | `2026.07.27.00` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -80,4 +89,4 @@ Install metadata for wangle lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T05:41:01Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T06:15:27Z._

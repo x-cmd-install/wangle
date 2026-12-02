@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/meta/wangle/releases/455663875",
-  "assets_url": "https://api.github.com/repos/meta/wangle/releases/455663875/assets",
-  "upload_url": "https://uploads.github.com/repos/meta/wangle/releases/455663875/assets{?name,label}",
-  "html_url": "https://github.com/meta/wangle/releases/tag/v2026.11.23.00",
-  "id": 455663875,
+  "url": "https://api.github.com/repos/meta/wangle/releases/463614553",
+  "assets_url": "https://api.github.com/repos/meta/wangle/releases/463614553/assets",
+  "upload_url": "https://uploads.github.com/repos/meta/wangle/releases/463614553/assets{?name,label}",
+  "html_url": "https://github.com/meta/wangle/releases/tag/v2026.11.30.00",
+  "id": 463614553,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,22 +25,22 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAamQHs4bKOED",
-  "tag_name": "v2026.11.23.00",
-  "target_commitish": "db6c7411b5e46224e023e447960bb2561f5a78c5",
-  "name": "v2026.11.23.00",
+  "node_id": "RE_kwDOAamQHs4bojJZ",
+  "tag_name": "v2026.11.30.00",
+  "target_commitish": "d13abfeccfc395219343158707e282c1b80428f8",
+  "name": "v2026.11.30.00",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-11-22T17:33:29Z",
-  "updated_at": "2026-11-23T16:10:28Z",
-  "published_at": "2026-11-23T16:10:26Z",
+  "created_at": "2026-11-29T17:33:39Z",
+  "updated_at": "2026-11-30T16:08:47Z",
+  "published_at": "2026-11-30T16:08:45Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/meta/wangle/releases/assets/783611207",
-      "id": 783611207,
-      "node_id": "RA_kwDOAamQHs4utPVH",
-      "name": "wangle-v2026.11.23.00.tar.gz",
+      "url": "https://api.github.com/repos/meta/wangle/releases/assets/813416225",
+      "id": 813416225,
+      "node_id": "RA_kwDOAamQHs4we78h",
+      "name": "wangle-v2026.11.30.00.tar.gz",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -65,18 +65,18 @@
       },
       "content_type": "application/gzip",
       "state": "uploaded",
-      "size": 466438,
-      "digest": "sha256:b8ec011e0544550c1734769a00073d42a90612d386874410e9f2ebebd2906c4f",
-      "download_count": 4,
-      "created_at": "2026-11-23T16:10:28Z",
-      "updated_at": "2026-11-23T16:10:28Z",
-      "browser_download_url": "https://github.com/meta/wangle/releases/download/v2026.11.23.00/wangle-v2026.11.23.00.tar.gz"
+      "size": 470016,
+      "digest": "sha256:2320cd8d0b5ead2c288efc2873732d8f563caa3ba45f80bcd24fa32c6bc5377b",
+      "download_count": 1,
+      "created_at": "2026-11-30T16:08:47Z",
+      "updated_at": "2026-11-30T16:08:47Z",
+      "browser_download_url": "https://github.com/meta/wangle/releases/download/v2026.11.30.00/wangle-v2026.11.30.00.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/meta/wangle/releases/assets/783611143",
-      "id": 783611143,
-      "node_id": "RA_kwDOAamQHs4utPUH",
-      "name": "wangle-v2026.11.23.00.zip",
+      "url": "https://api.github.com/repos/meta/wangle/releases/assets/813416130",
+      "id": 813416130,
+      "node_id": "RA_kwDOAamQHs4we77C",
+      "name": "wangle-v2026.11.30.00.zip",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -101,15 +101,15 @@
       },
       "content_type": "application/zip",
       "state": "uploaded",
-      "size": 734104,
-      "digest": "sha256:c766ddd5a76df16614c83e0104164b844a0cfcd634b1fdc700495b3569c257a5",
-      "download_count": 5,
-      "created_at": "2026-11-23T16:10:27Z",
-      "updated_at": "2026-11-23T16:10:27Z",
-      "browser_download_url": "https://github.com/meta/wangle/releases/download/v2026.11.23.00/wangle-v2026.11.23.00.zip"
+      "size": 739310,
+      "digest": "sha256:3f317a94a9452e64167054774fb5f978204ab798e0d43cf82720a8d547204041",
+      "download_count": 1,
+      "created_at": "2026-11-30T16:08:46Z",
+      "updated_at": "2026-11-30T16:08:46Z",
+      "browser_download_url": "https://github.com/meta/wangle/releases/download/v2026.11.30.00/wangle-v2026.11.30.00.zip"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/meta/wangle/tarball/v2026.11.23.00",
-  "zipball_url": "https://api.github.com/repos/meta/wangle/zipball/v2026.11.23.00",
-  "body": "Automated release from TagIt\n<details>\n  <summary>File Hashes</summary>\n  <ul>\n    <li>SHA2-256(wangle-v2026.11.23.00.zip)= c766ddd5a76df16614c83e0104164b844a0cfcd634b1fdc700495b3569c257a5</li>\n    <li>SHA2-512(wangle-v2026.11.23.00.zip)= 6f6b5da7dcaeb90c80152172cb885774a2ccc4b4cb7ff298f3d7e15dabbdaa0abe4e4ed8dc76384518ede61caac1104c0746bac42f6e5a06baa9fa9a126c061a</li>\n    <li>SHA2-256(wangle-v2026.11.23.00.tar.gz)= b8ec011e0544550c1734769a00073d42a90612d386874410e9f2ebebd2906c4f</li>\n    <li>SHA2-512(wangle-v2026.11.23.00.tar.gz)= 3a3e9ffe647a274f5744fd26e811ec6353ebacdd17a935a6592a2a56c6fa1d2307de85d9b06dabb0e458bcf45d70d8689938e914ebb342d82bff12ab9ebef0bb</li>\n  </ul>\n</details>"
+  "tarball_url": "https://api.github.com/repos/meta/wangle/tarball/v2026.11.30.00",
+  "zipball_url": "https://api.github.com/repos/meta/wangle/zipball/v2026.11.30.00",
+  "body": "Automated release from TagIt\n<details>\n  <summary>File Hashes</summary>\n  <ul>\n    <li>SHA2-256(wangle-v2026.11.30.00.zip)= 3f317a94a9452e64167054774fb5f978204ab798e0d43cf82720a8d547204041</li>\n    <li>SHA2-512(wangle-v2026.11.30.00.zip)= a0d7ea4aecc2ac81c3b87e7719eb098ccfdb86b070ac41ddb98493387afb3220b307c1aea7ab56d658b4e7d8248baa28c7fa0f10ba5584a84f7ec92893c2801a</li>\n    <li>SHA2-256(wangle-v2026.11.30.00.tar.gz)= 2320cd8d0b5ead2c288efc2873732d8f563caa3ba45f80bcd24fa32c6bc5377b</li>\n    <li>SHA2-512(wangle-v2026.11.30.00.tar.gz)= 4471b44fd7305851b8c51fbb2b8f52f1fe3a05a943d10eede9177b89a8ef8f25974336321e88bbe5d1988b9772917e6afd3d90dbaa5ef6a2add0a67507656653</li>\n  </ul>\n</details>"
 }

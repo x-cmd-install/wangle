@@ -51,40 +51,6 @@
     - ASL 2.0
   categories:
     - Unspecified
-- repo: fedora_39
-  subrepo: release
-  srcname: wangle
-  binnames:
-    - wangle
-    - wangle-devel
-    - wangle-debuginfo
-    - wangle-debugsource
-  visiblename: wangle
-  version: 2023.07.03.00
-  origversion: 2023.07.03.00-2.fc39
-  status: legacy
-  summary: Framework for building services in a consistent/modular/composable way
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: updates
-  srcname: wangle
-  binnames:
-    - wangle
-    - wangle-devel
-    - wangle-debuginfo
-    - wangle-debugsource
-  visiblename: wangle
-  version: 2023.10.16.00
-  origversion: 2023.10.16.00-1.fc39
-  status: outdated
-  summary: Framework for building services in a consistent/modular/composable way
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: wangle
@@ -190,7 +156,7 @@
 - repo: homebrew
   srcname: wangle
   visiblename: wangle
-  version: 2026.11.23.00
+  version: 2026.11.30.00
   origversion: null
   status: newest
   summary: Modular, composable client/server abstractions framework

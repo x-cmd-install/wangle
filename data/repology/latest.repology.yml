@@ -1,3 +1,17 @@
+- repo: nix_stable_25_05
+  srcname: wangle
+  visiblename: wangle
+  version: 2025.04.21.00
+  origversion: null
+  status: outdated
+  summary: Open-source C++ networking library
+  maintainers:
+    - pierre@pierre.is
+    - nixpkgs@kylesferrazza.com
+    - nixpkgs@emily.moe
+    - techknowlogick@gitea.com
+  licenses:
+    - Apache-2.0
 - repo: aosc
   srcname: runtime-network/wangle
   binname: wangle
@@ -83,121 +97,6 @@
     - Apache-2.0
   categories:
     - Unspecified
-- repo: vcpkg
-  srcname: wangle
-  visiblename: wangle
-  version: 2026.02.23.00
-  origversion: null
-  status: outdated
-  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
-- repo: xrepo
-  srcname: wangle
-  visiblename: wangle
-  version: 2024.02.26
-  origversion: null
-  status: legacy
-  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
-  licenses:
-    - Apache-2.0
-- repo: xrepo
-  srcname: wangle
-  visiblename: wangle
-  version: 2024.03.04
-  origversion: null
-  status: legacy
-  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
-  licenses:
-    - Apache-2.0
-- repo: xrepo
-  srcname: wangle
-  visiblename: wangle
-  version: 2024.03.11
-  origversion: null
-  status: legacy
-  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
-  licenses:
-    - Apache-2.0
-- repo: xrepo
-  srcname: wangle
-  visiblename: wangle
-  version: 2024.03.18
-  origversion: null
-  status: legacy
-  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
-  licenses:
-    - Apache-2.0
-- repo: xrepo
-  srcname: wangle
-  visiblename: wangle
-  version: 2024.03.25
-  origversion: null
-  status: legacy
-  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
-  licenses:
-    - Apache-2.0
-- repo: xrepo
-  srcname: wangle
-  visiblename: wangle
-  version: 2024.04.01
-  origversion: null
-  status: legacy
-  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
-  licenses:
-    - Apache-2.0
-- repo: xrepo
-  srcname: wangle
-  visiblename: wangle
-  version: 2024.06.10
-  origversion: null
-  status: legacy
-  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
-  licenses:
-    - Apache-2.0
-- repo: xrepo
-  srcname: wangle
-  visiblename: wangle
-  version: 2024.06.17
-  origversion: null
-  status: legacy
-  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
-  licenses:
-    - Apache-2.0
-- repo: xrepo
-  srcname: wangle
-  visiblename: wangle
-  version: 2024.06.24
-  origversion: null
-  status: legacy
-  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
-  licenses:
-    - Apache-2.0
-- repo: xrepo
-  srcname: wangle
-  visiblename: wangle
-  version: 2024.07.01
-  origversion: null
-  status: legacy
-  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
-  licenses:
-    - Apache-2.0
-- repo: xrepo
-  srcname: wangle
-  visiblename: wangle
-  version: 2024.07.08
-  origversion: null
-  status: legacy
-  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
-  licenses:
-    - Apache-2.0
-- repo: xrepo
-  srcname: wangle
-  visiblename: wangle
-  version: 2024.07.15
-  origversion: null
-  status: outdated
-  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
-  licenses:
-    - Apache-2.0
 - repo: fedora_42
   subrepo: release
   srcname: wangle
@@ -378,20 +277,6 @@
     - techknowlogick@gitea.com
   licenses:
     - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: wangle
-  visiblename: wangle
-  version: 2025.04.21.00
-  origversion: null
-  status: outdated
-  summary: Open-source C++ networking library
-  maintainers:
-    - pierre@pierre.is
-    - nixpkgs@kylesferrazza.com
-    - nixpkgs@emily.moe
-    - techknowlogick@gitea.com
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_25_11
   srcname: wangle
   visiblename: wangle
@@ -450,5 +335,120 @@
     - nixpkgs@emily.moe
     - techknowlogick@gitea.com
     - lf-@github
+  licenses:
+    - Apache-2.0
+- repo: vcpkg
+  srcname: wangle
+  visiblename: wangle
+  version: 2026.02.23.00
+  origversion: null
+  status: outdated
+  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
+- repo: xrepo
+  srcname: wangle
+  visiblename: wangle
+  version: 2024.02.26
+  origversion: null
+  status: legacy
+  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
+  licenses:
+    - Apache-2.0
+- repo: xrepo
+  srcname: wangle
+  visiblename: wangle
+  version: 2024.03.04
+  origversion: null
+  status: legacy
+  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
+  licenses:
+    - Apache-2.0
+- repo: xrepo
+  srcname: wangle
+  visiblename: wangle
+  version: 2024.03.11
+  origversion: null
+  status: legacy
+  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
+  licenses:
+    - Apache-2.0
+- repo: xrepo
+  srcname: wangle
+  visiblename: wangle
+  version: 2024.03.18
+  origversion: null
+  status: legacy
+  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
+  licenses:
+    - Apache-2.0
+- repo: xrepo
+  srcname: wangle
+  visiblename: wangle
+  version: 2024.03.25
+  origversion: null
+  status: legacy
+  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
+  licenses:
+    - Apache-2.0
+- repo: xrepo
+  srcname: wangle
+  visiblename: wangle
+  version: 2024.04.01
+  origversion: null
+  status: legacy
+  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
+  licenses:
+    - Apache-2.0
+- repo: xrepo
+  srcname: wangle
+  visiblename: wangle
+  version: 2024.06.10
+  origversion: null
+  status: legacy
+  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
+  licenses:
+    - Apache-2.0
+- repo: xrepo
+  srcname: wangle
+  visiblename: wangle
+  version: 2024.06.17
+  origversion: null
+  status: legacy
+  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
+  licenses:
+    - Apache-2.0
+- repo: xrepo
+  srcname: wangle
+  visiblename: wangle
+  version: 2024.06.24
+  origversion: null
+  status: legacy
+  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
+  licenses:
+    - Apache-2.0
+- repo: xrepo
+  srcname: wangle
+  visiblename: wangle
+  version: 2024.07.01
+  origversion: null
+  status: legacy
+  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
+  licenses:
+    - Apache-2.0
+- repo: xrepo
+  srcname: wangle
+  visiblename: wangle
+  version: 2024.07.08
+  origversion: null
+  status: legacy
+  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
+  licenses:
+    - Apache-2.0
+- repo: xrepo
+  srcname: wangle
+  visiblename: wangle
+  version: 2024.07.15
+  origversion: null
+  status: outdated
+  summary: Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
   licenses:
     - Apache-2.0

@@ -1,7 +1,7 @@
-- repo: nix_stable_25_05
+- repo: nix_stable_24_11
   srcname: wangle
   visiblename: wangle
-  version: 2025.04.21.00
+  version: 2024.11.18.00
   origversion: null
   status: outdated
   summary: Open-source C++ networking library
@@ -12,59 +12,6 @@
     - techknowlogick@gitea.com
   licenses:
     - Apache-2.0
-- repo: aosc
-  srcname: runtime-network/wangle
-  binname: wangle
-  visiblename: wangle
-  version: 2026.06.22.00
-  origversion: null
-  status: outdated
-  summary: A networking library providing common abstractions for clients and servers
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - libs
-- repo: aur
-  srcname: wangle
-  binname: wangle
-  visiblename: wangle
-  version: 2025.11.24.00
-  origversion: 2025.11.24.00-1
-  status: outdated
-  summary: C++ networking library providing client/server abstractions for building services
-  maintainers:
-    - mranno@aur
-    - envolution@aur
-  licenses:
-    - Apache-2.0
-- repo: aur
-  srcname: wangle-git
-  binname: wangle-git
-  visiblename: wangle-git
-  version: 2025.06.02.00
-  origversion: 2025.06.02.00+r6863+g86633ba4b-1
-  status: rolling
-  summary: C++ networking library providing client/server abstractions for building services
-  maintainers:
-    - envolution@aur
-  licenses:
-    - Apache-2.0
-- repo: epel_9
-  srcname: wangle
-  binnames:
-    - wangle
-    - wangle-devel
-    - wangle-debuginfo
-    - wangle-debugsource
-  visiblename: wangle
-  version: 2023.04.24.00
-  origversion: 2023.04.24.00-1.el9
-  status: outdated
-  summary: Framework for building services in a consistent/modular/composable way
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: wangle
@@ -127,13 +74,66 @@
     - Apache-2.0
   categories:
     - Unspecified
+- repo: aosc
+  srcname: runtime-network/wangle
+  binname: wangle
+  visiblename: wangle
+  version: 2026.06.22.00
+  origversion: null
+  status: outdated
+  summary: A networking library providing common abstractions for clients and servers
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - libs
+- repo: aur
+  srcname: wangle
+  binname: wangle
+  visiblename: wangle
+  version: 2025.11.24.00
+  origversion: 2025.11.24.00-1
+  status: outdated
+  summary: C++ networking library providing client/server abstractions for building services
+  maintainers:
+    - mranno@aur
+    - envolution@aur
+  licenses:
+    - Apache-2.0
+- repo: aur
+  srcname: wangle-git
+  binname: wangle-git
+  visiblename: wangle-git
+  version: 2025.06.02.00
+  origversion: 2025.06.02.00+r6863+g86633ba4b-1
+  status: rolling
+  summary: C++ networking library providing client/server abstractions for building services
+  maintainers:
+    - envolution@aur
+  licenses:
+    - Apache-2.0
+- repo: epel_9
+  srcname: wangle
+  binnames:
+    - wangle
+    - wangle-devel
+    - wangle-debuginfo
+    - wangle-debugsource
+  visiblename: wangle
+  version: 2023.04.24.00
+  origversion: 2023.04.24.00-1.el9
+  status: outdated
+  summary: Framework for building services in a consistent/modular/composable way
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
 - repo: freebsd
   srcname: net/wangle
   binname: wangle
   visiblename: net/wangle
-  version: 2026.10.26.00
-  origversion: 2026.10.26.00_1
-  status: outdated
+  version: 2026.12.07.00
+  origversion: null
+  status: newest
   summary: Framework for building services in a consistent/modular/composable way
   maintainers:
     - yuri@freebsd.org
@@ -170,7 +170,7 @@
 - repo: homebrew
   srcname: wangle
   visiblename: wangle
-  version: 2026.11.30.00
+  version: 2026.12.07.00
   origversion: null
   status: newest
   summary: Modular, composable client/server abstractions framework
@@ -263,10 +263,10 @@
     - nixpkgs@kylesferrazza.com
   licenses:
     - Apache-2.0
-- repo: nix_stable_24_11
+- repo: nix_stable_25_05
   srcname: wangle
   visiblename: wangle
-  version: 2024.11.18.00
+  version: 2025.04.21.00
   origversion: null
   status: outdated
   summary: Open-source C++ networking library

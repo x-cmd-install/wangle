@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 472243,
       "digest": "sha256:5e97e1e5dccb26a29f8cd8324c83039752bf5efef6ba4e6e77d5512d88d5a49f",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-07T16:12:08Z",
       "updated_at": "2026-12-07T16:12:09Z",
       "browser_download_url": "https://github.com/meta/wangle/releases/download/v2026.12.07.00/wangle-v2026.12.07.00.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 743456,
       "digest": "sha256:9bd916744d60919ff14672d6d7a895146e2524d3192086c937488711d990b227",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-07T16:12:07Z",
       "updated_at": "2026-12-07T16:12:08Z",
       "browser_download_url": "https://github.com/meta/wangle/releases/download/v2026.12.07.00/wangle-v2026.12.07.00.zip"

@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2026.12.07.00` (2026-12-07)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-09
 - **Assets in release**: 2
 
 ## Popularity
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 321 · **Merged PRs**: 7 · **Open PRs**: 14 · **Closed issues**: 115 · **Open issues**: 33 · **Commits**: 7925
+- **Releases**: 321 · **Merged PRs**: 7 · **Open PRs**: 14 · **Closed issues**: 115 · **Open issues**: 33 · **Commits**: 7927
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 8 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-10 | 12 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-12 | 25 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-14 | 51 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-19 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-10 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-11 | 8 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-11 | 12 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-13 | 25 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-15 | 51 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-20 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for wangle lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T09:48:25Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T13:04:02Z._

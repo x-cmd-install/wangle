@@ -14,14 +14,14 @@ x install wangle
 
 ## Code insight
 
-Total: **39,920** lines of code across **290** files in the top 5 languages.
+Total: **39,968** lines of code across **291** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Cpp | 15,107 | 2,508 | 2,702 | 86 |
-| Python | 11,471 | 1,166 | 1,843 | 41 |
+| Python | 11,519 | 1,170 | 1,851 | 42 |
 | CHeader | 8,622 | 4,764 | 2,211 | 110 |
-| CMake | 3,708 | 1,506 | 539 | 46 |
+| CMake | 3,708 | 1,508 | 539 | 46 |
 | Yaml | 708 | 35 | 117 | 7 |
 
 ## OpenSSF Scorecard
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,098 · **Forks**: 545 · **Open issues**: 148 · **Contributors**: 287
+- **Stars**: 3,098 · **Forks**: 545 · **Open issues**: 148 · **Contributors**: 286
 
 ## Totals (cumulative)
 
-- **Releases**: 322 · **Merged PRs**: 7 · **Open PRs**: 14 · **Closed issues**: 115 · **Open issues**: 33 · **Commits**: 7938
+- **Releases**: 322 · **Merged PRs**: 7 · **Open PRs**: 14 · **Closed issues**: 115 · **Open issues**: 33 · **Commits**: 7942
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-17 | 8 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-17 | 12 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-19 | 25 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-21 | 51 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-26 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-17 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-18 | 8 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-18 | 12 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-20 | 25 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-22 | 51 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-27 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for wangle lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T11:03:27Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T04:42:06Z._

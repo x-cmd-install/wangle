@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 472993,
       "digest": "sha256:c6f49756a3127d99edb5afdfda985de0ac6d84f6689bdb4679f381ec763c583b",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-14T16:09:14Z",
       "updated_at": "2026-12-14T16:09:14Z",
       "browser_download_url": "https://github.com/meta/wangle/releases/download/v2026.12.14.00/wangle-v2026.12.14.00.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 744872,
       "digest": "sha256:ef65d68266bb947f00b797ddb8968a1c22959df6c38e7df0c592de852729ffcb",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-14T16:09:12Z",
       "updated_at": "2026-12-14T16:09:13Z",
       "browser_download_url": "https://github.com/meta/wangle/releases/download/v2026.12.14.00/wangle-v2026.12.14.00.zip"

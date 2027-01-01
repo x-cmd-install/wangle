@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 7 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-02 | 11 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-04 | 24 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-05 | 50 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-10 | 99 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-12-02 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 7 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-03 | 11 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-05 | 24 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-06 | 49 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-11 | 99 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -70,15 +70,6 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [wangle-v2026.12.28.00.tar.gz](https://github.com/facebook/wangle/releases/download/v2026.12.28.00/wangle-v2026.12.28.00.tar.gz) | 464.8 KiB | `native/unknown` |
 | [wangle-v2026.12.28.00.zip](https://github.com/facebook/wangle/releases/download/v2026.12.28.00/wangle-v2026.12.28.00.zip) | 731.3 KiB | `other` |
-
-## Distribution status
-
-Reported by **40** distros on [repology.org](https://repology.org/project/wangle). **2** are ✅ on the latest upstream release, **21** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2026.12.14.00` | ✅ latest |
-| Nix unstable | `2026.07.27.00` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -89,4 +80,4 @@ Install metadata for wangle lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T05:01:38Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T05:25:43Z._
